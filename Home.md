@@ -1,5 +1,5 @@
 Welcome to the Icandoit-team13 wiki!
-![Static Badge](https://img.shields.io/badge/Leader)
+[Static Badge](https://img.shields.io/badge/Leader)
 
 
 
