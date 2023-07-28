@@ -15,7 +15,9 @@
 예) userData, userPassword
 
 - snake-case (스네이크 케이스) <br>
-모든 글자가 소문자이며 단어마다 언더바(_)로 연결하는 방법.
+모든 글자가 소문자이며 단어마다 언더바(_)로 연결하는 방법. <br>
+뱀이 기어다니는 모습을 닮아 스네이크 케이스라고 부른다. <br>
+예) user_data, user_password
 
 <br>
 
