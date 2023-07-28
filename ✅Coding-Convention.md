@@ -19,6 +19,11 @@
 뱀이 기어다니는 모습을 닮아 스네이크 케이스라고 부른다. <br>
 예) user_data, user_password
 
+- PascalCase (파스칼 케이스) <br>
+첫글자와 이어지는 단어의 첫글자를 대문자로 표기하는 방법.<br>
+예) UserData, UserPassword
+
+
 <br>
 
 |구분|사용 규칙|
