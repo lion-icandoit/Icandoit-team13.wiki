@@ -1,5 +1,8 @@
 ##  1. commit 메세지 구조
-![image](https://github.com/lion-icandoit/Icandoit-team13/assets/70478015/b059c669-97bc-4a7f-97c4-4afcc329aa6a)
+
+<img src="https://github.com/lion-icandoit/Icandoit-team13/assets/70478015/b059c669-97bc-4a7f-97c4-4afcc329aa6a">
+
+
 - <type> : commit 의도에 맞는 타입을 작성한다.
 - <body> : 본문의 내용으로 제목에서 생략한 상세 내용을 작성하고, 제목으로 충분한 표현이 가능하다면 생략 가능하다.
 - <footer> : 꼬리말로 이슈 트래커를 명시하는 것으로 어떤 이슈에서 왔는지와 같은 참조 정보를 추가하고 싶은 경우에 작성한다.
@@ -44,4 +47,5 @@
 <br>
 
 ## 6. 작성 예시
-![image](https://github.com/lion-icandoit/Icandoit-team13/assets/70478015/e63da96c-ff99-478f-9262-86428a85cc93)
+<img src="https://github.com/lion-icandoit/Icandoit-team13/assets/70478015/e63da96c-ff99-478f-9262-86428a85cc93" width="60%">
+
