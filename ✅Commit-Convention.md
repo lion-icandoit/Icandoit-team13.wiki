@@ -47,5 +47,5 @@
 <br>
 
 ## 6. 작성 예시
-<img src="https://github.com/lion-icandoit/Icandoit-team13/assets/70478015/e63da96c-ff99-478f-9262-86428a85cc93" width="60%">
+<img src="https://github.com/lion-icandoit/Icandoit-team13/assets/70478015/e63da96c-ff99-478f-9262-86428a85cc93" width="65%">
 
