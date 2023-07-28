@@ -1,3 +1,7 @@
 Welcome to the Icandoit-team13 wiki!
+| [황초원(L)](https://github.com/chowonn)                |                 [전진승(SM)](https://github.com/wlstmd1004v)                  |         [홍다영](https://github.com/hongdayeong)         |         [김재희](https://github.com/jay0425)        |
+| :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------: |
+| ![황초원의 프로필 사진](https://github.com/wlstmd1004v/wlstmd1004v/assets/111503649/79134ca7-8e68-4300-a2cd-69f4daa2e91a) | ![전진승의 프로필 사진](https://github.com/wlstmd1004v/wlstmd1004v/assets/111503649/79134ca7-8e68-4300-a2cd-69f4daa2e91a) | ![홍다영의 프로필 사진](https://github.com/wlstmd1004v/wlstmd1004v/assets/111503649/79134ca7-8e68-4300-a2cd-69f4daa2e91a) | ![김재희의 프로필 사진](https://github.com/wlstmd1004v/wlstmd1004v/assets/111503649/79134ca7-8e68-4300-a2cd-69f4daa2e91a) |
+
 
 [I Can do it 배포 주소]()
