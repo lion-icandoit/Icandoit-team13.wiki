@@ -1,4 +1,3 @@
-# Introduction to Coding Convention
 
 ## 1. Coding Convention의 정의와 기능
 
