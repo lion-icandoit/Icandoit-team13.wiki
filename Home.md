@@ -6,6 +6,6 @@ Welcome to the Icandoit-team13 wiki!
 
 [I Can do it 배포 주소]()
 
-[Coding Convention](https://github.com/lion-icandoit/Icandoit-team13/wiki/Coding-Convention)
+[Coding Convention](https://github.com/lion-icandoit/Icandoit-team13/wiki/%E2%9C%85Coding-Convention)
 
 [Commit Convention](https://github.com/lion-icandoit/Icandoit-team13/wiki/%E2%9C%85Commit-Convention)
